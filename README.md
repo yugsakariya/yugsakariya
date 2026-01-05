@@ -1,5 +1,5 @@
 # 💫 About Me:
-"I am a dedicated developer who bridges the gap between dynamic user interfaces and robust server-side logic. While my professional focus is on Frontend Development, my passion lies in Backend architecture, where I apply a rigorous approach to system design. I specialize in seamless full-stack integration, ensuring that the connection between the client and server is not only efficient but flawless. I pride myself on writing clean, maintainable code that eliminates errors at the source, delivering a bug-free experience where data flows perfectly from the database to the screen.
+I am a dedicated developer who bridges the gap between dynamic user interfaces and robust server-side logic. While my professional focus is on Frontend Development, my passion lies in Backend architecture, where I apply a rigorous approach to system design. I specialize in seamless full-stack integration, ensuring that the connection between the client and server is not only efficient but flawless. I pride myself on writing clean, maintainable code that eliminates errors at the source, delivering a bug-free experience where data flows perfectly from the database to the screen.
 
 
 ## 🌐 Socials:
